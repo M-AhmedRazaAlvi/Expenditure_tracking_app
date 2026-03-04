@@ -1,0 +1,3522 @@
+[
+  {
+    "category": "Finance",
+    "name": "target",
+    "icon": "assets/icons/app_icons/finance_icons/finance1.png"
+  },
+  {
+    "category": "Finance",
+    "name": "bank",
+    "icon": "assets/icons/app_icons/finance_icons/finance2.png"
+  },
+  {
+    "category": "Finance",
+    "name": "stock_graph",
+    "icon": "assets/icons/app_icons/finance_icons/finance3.png"
+  },
+  {
+    "category": "Finance",
+    "name": "analytics_chart",
+    "icon": "assets/icons/app_icons/finance_icons/finance4.png"
+  },
+  {
+    "category": "Finance",
+    "name": "credit_card",
+    "icon": "assets/icons/app_icons/finance_icons/finance5.png"
+  },
+  {
+    "category": "Finance",
+    "name": "money_bag",
+    "icon": "assets/icons/app_icons/finance_icons/finance6.png"
+  },
+  {
+    "category": "Finance",
+    "name": "invoice",
+    "icon": "assets/icons/app_icons/finance_icons/finance7.png"
+  },
+  {
+    "category": "Finance",
+    "name": "document_report",
+    "icon": "assets/icons/app_icons/finance_icons/finance8.png"
+  },
+  {
+    "category": "Finance",
+    "name": "statement",
+    "icon": "assets/icons/app_icons/finance_icons/finance9.png"
+  },
+  {
+    "category": "Finance",
+    "name": "currency_conversion",
+    "icon": "assets/icons/app_icons/finance_icons/finance10.png"
+  },
+  {
+    "category": "Finance",
+    "name": "bill_receipt",
+    "icon": "assets/icons/app_icons/finance_icons/finance11.png"
+  },
+  {
+    "category": "Finance",
+    "name": "contract",
+    "icon": "assets/icons/app_icons/finance_icons/finance12.png"
+  },
+  {
+    "category": "Finance",
+    "name": "bitcoin",
+    "icon": "assets/icons/app_icons/finance_icons/finance13.png"
+  },
+  {
+    "category": "Finance",
+    "name": "safe_box",
+    "icon": "assets/icons/app_icons/finance_icons/finance14.png"
+  },
+  {
+    "category": "Finance",
+    "name": "calculator",
+    "icon": "assets/icons/app_icons/finance_icons/finance15.png"
+  },
+  {
+    "category": "Finance",
+    "name": "calendar_payment",
+    "icon": "assets/icons/app_icons/finance_icons/finance16.png"
+  },
+  {
+    "category": "Finance",
+    "name": "calendar_event",
+    "icon": "assets/icons/app_icons/finance_icons/finance17.png"
+  },
+  {
+    "category": "Finance",
+    "name": "credit_card_alt",
+    "icon": "assets/icons/app_icons/finance_icons/finance18.png"
+  },
+  {
+    "category": "Finance",
+    "name": "chart_dashboard",
+    "icon": "assets/icons/app_icons/finance_icons/finance19.png"
+  },
+  {
+    "category": "Finance",
+    "name": "debit_card",
+    "icon": "assets/icons/app_icons/finance_icons/finance20.png"
+  },
+  {
+    "category": "Finance",
+    "name": "money_withdraw",
+    "icon": "assets/icons/app_icons/finance_icons/finance21.png"
+  },
+  {
+    "category": "Finance",
+    "name": "currency_dollar",
+    "icon": "assets/icons/app_icons/finance_icons/finance22.png"
+  },
+  {
+    "category": "Finance",
+    "name": "currency_euro",
+    "icon": "assets/icons/app_icons/finance_icons/finance23.png"
+  },
+  {
+    "category": "Finance",
+    "name": "currency_pound",
+    "icon": "assets/icons/app_icons/finance_icons/finance24.png"
+  },
+  {
+    "category": "Finance",
+    "name": "currency_yen",
+    "icon": "assets/icons/app_icons/finance_icons/finance25.png"
+  },
+  {
+    "category": "Finance",
+    "name": "currency_exchange",
+    "icon": "assets/icons/app_icons/finance_icons/finance26.png"
+  },
+  {
+    "category": "Finance",
+    "name": "currency_euro_alt",
+    "icon": "assets/icons/app_icons/finance_icons/finance27.png"
+  },
+  {
+    "category": "Finance",
+    "name": "clock",
+    "icon": "assets/icons/app_icons/finance_icons/finance28.png"
+  },
+  {
+    "category": "Finance",
+    "name": "growth_chart",
+    "icon": "assets/icons/app_icons/finance_icons/finance29.png"
+  },
+  {
+    "category": "Finance",
+    "name": "progress_chart",
+    "icon": "assets/icons/app_icons/finance_icons/finance30.png"
+  },
+  {
+    "category": "Finance",
+    "name": "transaction",
+    "icon": "assets/icons/app_icons/finance_icons/finance31.png"
+  },
+  {
+    "category": "Finance",
+    "name": "invoice_paid",
+    "icon": "assets/icons/app_icons/finance_icons/finance32.png"
+  },
+  {
+    "category": "Finance",
+    "name": "bill",
+    "icon": "assets/icons/app_icons/finance_icons/finance33.png"
+  },
+  {
+    "category": "Finance",
+    "name": "idea_bulb",
+    "icon": "assets/icons/app_icons/finance_icons/finance34.png"
+  },
+  {
+    "category": "Finance",
+    "name": "investment",
+    "icon": "assets/icons/app_icons/finance_icons/finance35.png"
+  },
+  {
+    "category": "Finance",
+    "name": "pie_chart",
+    "icon": "assets/icons/app_icons/finance_icons/finance36.png"
+  },
+  {
+    "category": "Finance",
+    "name": "savings",
+    "icon": "assets/icons/app_icons/finance_icons/finance37.png"
+  },
+  {
+    "category": "Finance",
+    "name": "stack_money",
+    "icon": "assets/icons/app_icons/finance_icons/finance38.png"
+  },
+  {
+    "category": "Finance",
+    "name": "gold_bars",
+    "icon": "assets/icons/app_icons/finance_icons/finance39.png"
+  },
+  {
+    "category": "Finance",
+    "name": "cash_machine",
+    "icon": "assets/icons/app_icons/finance_icons/finance40.png"
+  },
+  {
+    "category": "Finance",
+    "name": "briefcase",
+    "icon": "assets/icons/app_icons/finance_icons/finance41.png"
+  },
+  {
+    "category": "Finance",
+    "name": "portfolio",
+    "icon": "assets/icons/app_icons/finance_icons/finance42.png"
+  },
+  {
+    "category": "Finance",
+    "name": "suitcase",
+    "icon": "assets/icons/app_icons/finance_icons/finance43.png"
+  },
+  {
+    "category": "Finance",
+    "name": "handbag",
+    "icon": "assets/icons/app_icons/finance_icons/finance44.png"
+  },
+  {
+    "category": "Finance",
+    "name": "wallet",
+    "icon": "assets/icons/app_icons/finance_icons/finance45.png"
+  },
+  {
+    "category": "Finance",
+    "name": "wallet_alt",
+    "icon": "assets/icons/app_icons/finance_icons/finance46.png"
+  },
+  {
+    "category": "Finance",
+    "name": "card_wallet",
+    "icon": "assets/icons/app_icons/finance_icons/finance47.png"
+  },
+  {
+    "category": "Finance",
+    "name": "payment_wallet",
+    "icon": "assets/icons/app_icons/finance_icons/finance48.png"
+  },
+  {
+    "category": "Finance",
+    "name": "percent",
+    "icon": "assets/icons/app_icons/finance_icons/finance49.png"
+  },
+  {
+    "category": "Finance",
+    "name": "analytics_graph",
+    "icon": "assets/icons/app_icons/finance_icons/finance50.png"
+  },
+  {
+    "category": "Finance",
+    "name": "pound_currency",
+    "icon": "assets/icons/app_icons/finance_icons/finance51.png"
+  },
+  {
+    "category": "Finance",
+    "name": "euro_currency",
+    "icon": "assets/icons/app_icons/finance_icons/finance52.png"
+  },
+  {
+    "category": "Finance",
+    "name": "folder_finance",
+    "icon": "assets/icons/app_icons/finance_icons/finance53.png"
+  },
+  {
+    "category": "Finance",
+    "name": "document_finance",
+    "icon": "assets/icons/app_icons/finance_icons/finance54.png"
+  },
+  {
+    "category": "Finance",
+    "name": "graph_up",
+    "icon": "assets/icons/app_icons/finance_icons/finance55.png"
+  },
+  {
+    "category": "Finance",
+    "name": "organization_chart",
+    "icon": "assets/icons/app_icons/finance_icons/finance56.png"
+  },
+  {
+    "category": "Finance",
+    "name": "target_icon",
+    "icon": "assets/icons/app_icons/finance_icons/finance57.png"
+  },
+  {
+    "category": "Finance",
+    "name": "bank_machine",
+    "icon": "assets/icons/app_icons/finance_icons/finance58.png"
+  },
+  {
+    "category": "Finance",
+    "name": "yen_currency",
+    "icon": "assets/icons/app_icons/finance_icons/finance59.png"
+  },
+  {
+    "category": "Finance",
+    "name": "dollar_currency",
+    "icon": "assets/icons/app_icons/finance_icons/finance60.png"
+  },
+  {
+    "category": "Finance",
+    "name": "coin_stack",
+    "icon": "assets/icons/app_icons/finance_icons/finance61.png"
+  },
+  {
+    "category": "Finance",
+    "name": "database_storage",
+    "icon": "assets/icons/app_icons/finance_icons/finance62.png"
+  },
+  {
+    "category": "Home",
+    "name": "house",
+    "icon": "assets/icons/app_icons/home_icons/home1.png"
+  },
+  {
+    "category": "Home",
+    "name": "tools",
+    "icon": "assets/icons/app_icons/home_icons/home2.png"
+  },
+  {
+    "category": "Home",
+    "name": "vacuum_cleaner",
+    "icon": "assets/icons/app_icons/home_icons/home3.png"
+  },
+  {
+    "category": "Home",
+    "name": "rice_cooker",
+    "icon": "assets/icons/app_icons/home_icons/home4.png"
+  },
+  {
+    "category": "Home",
+    "name": "washing_machine",
+    "icon": "assets/icons/app_icons/home_icons/home5.png"
+  },
+  {
+    "category": "Home",
+    "name": "microwave",
+    "icon": "assets/icons/app_icons/home_icons/home6.png"
+  },
+  {
+    "category": "Home",
+    "name": "fan",
+    "icon": "assets/icons/app_icons/home_icons/home7.png"
+  },
+  {
+    "category": "Home",
+    "name": "iron",
+    "icon": "assets/icons/app_icons/home_icons/home8.png"
+  },
+  {
+    "category": "Home",
+    "name": "drill",
+    "icon": "assets/icons/app_icons/home_icons/home9.png"
+  },
+  {
+    "category": "Home",
+    "name": "door",
+    "icon": "assets/icons/app_icons/home_icons/home10.png"
+  },
+  {
+    "category": "Home",
+    "name": "toilet_paper",
+    "icon": "assets/icons/app_icons/home_icons/home11.png"
+  },
+  {
+    "category": "Home",
+    "name": "lamp",
+    "icon": "assets/icons/app_icons/home_icons/home12.png"
+  },
+  {
+    "category": "Home",
+    "name": "bed",
+    "icon": "assets/icons/app_icons/home_icons/home13.png"
+  },
+  {
+    "category": "Home",
+    "name": "screw",
+    "icon": "assets/icons/app_icons/home_icons/home14.png"
+  },
+  {
+    "category": "Home",
+    "name": "brick_wall",
+    "icon": "assets/icons/app_icons/home_icons/home15.png"
+  },
+  {
+    "category": "Home",
+    "name": "shopping_cart",
+    "icon": "assets/icons/app_icons/home_icons/home16.png"
+  },
+  {
+    "category": "Home",
+    "name": "helmet",
+    "icon": "assets/icons/app_icons/home_icons/home17.png"
+  },
+  {
+    "category": "Home",
+    "name": "trowel",
+    "icon": "assets/icons/app_icons/home_icons/home18.png"
+  },
+  {
+    "category": "Home",
+    "name": "jackhammer",
+    "icon": "assets/icons/app_icons/home_icons/home19.png"
+  },
+  {
+    "category": "Home",
+    "name": "construction_helmet",
+    "icon": "assets/icons/app_icons/home_icons/home20.png"
+  },
+  {
+    "category": "Home",
+    "name": "shovel",
+    "icon": "assets/icons/app_icons/home_icons/home21.png"
+  },
+  {
+    "category": "Home",
+    "name": "measuring_tape",
+    "icon": "assets/icons/app_icons/home_icons/home22.png"
+  },
+  {
+    "category": "Home",
+    "name": "paint_roller",
+    "icon": "assets/icons/app_icons/home_icons/home23.png"
+  },
+  {
+    "category": "Home",
+    "name": "power_drill",
+    "icon": "assets/icons/app_icons/home_icons/home24.png"
+  },
+  {
+    "category": "Home",
+    "name": "traffic_cone",
+    "icon": "assets/icons/app_icons/home_icons/home25.png"
+  },
+  {
+    "category": "Home",
+    "name": "plug",
+    "icon": "assets/icons/app_icons/home_icons/home26.png"
+  },
+  {
+    "category": "Home",
+    "name": "office_chair",
+    "icon": "assets/icons/app_icons/home_icons/home27.png"
+  },
+  {
+    "category": "Home",
+    "name": "sink",
+    "icon": "assets/icons/app_icons/home_icons/home28.png"
+  },
+  {
+    "category": "Home",
+    "name": "dresser",
+    "icon": "assets/icons/app_icons/home_icons/home29.png"
+  },
+  {
+    "category": "Home",
+    "name": "cabinet",
+    "icon": "assets/icons/app_icons/home_icons/home30.png"
+  },
+  {
+    "category": "Home",
+    "name": "desk",
+    "icon": "assets/icons/app_icons/home_icons/home31.png"
+  },
+  {
+    "category": "Home",
+    "name": "vanity",
+    "icon": "assets/icons/app_icons/home_icons/home32.png"
+  },
+  {
+    "category": "Home",
+    "name": "wardrobe",
+    "icon": "assets/icons/app_icons/home_icons/home33.png"
+  },
+  {
+    "category": "Home",
+    "name": "sofa",
+    "icon": "assets/icons/app_icons/home_icons/home34.png"
+  },
+  {
+    "category": "Home",
+    "name": "laundry_machine",
+    "icon": "assets/icons/app_icons/home_icons/home35.png"
+  },
+  {
+    "category": "Home",
+    "name": "fire",
+    "icon": "assets/icons/app_icons/home_icons/home36.png"
+  },
+  {
+    "category": "Home",
+    "name": "water_drop",
+    "icon": "assets/icons/app_icons/home_icons/home37.png"
+  },
+  {
+    "category": "Food",
+    "name": "restaurant",
+    "icon": "assets/icons/app_icons/food_icons/food1.png"
+  },
+  {
+    "category": "Food",
+    "name": "cake_slice",
+    "icon": "assets/icons/app_icons/food_icons/food2.png"
+  },
+  {
+    "category": "Food",
+    "name": "ice_cream",
+    "icon": "assets/icons/app_icons/food_icons/food3.png"
+  },
+  {
+    "category": "Food",
+    "name": "cupcake",
+    "icon": "assets/icons/app_icons/food_icons/food4.png"
+  },
+  {
+    "category": "Food",
+    "name": "boiled_egg",
+    "icon": "assets/icons/app_icons/food_icons/food5.png"
+  },
+  {
+    "category": "Food",
+    "name": "egg",
+    "icon": "assets/icons/app_icons/food_icons/food6.png"
+  },
+  {
+    "category": "Food",
+    "name": "rice_bowl",
+    "icon": "assets/icons/app_icons/food_icons/food7.png"
+  },
+  {
+    "category": "Food",
+    "name": "broccoli",
+    "icon": "assets/icons/app_icons/food_icons/food8.png"
+  },
+  {
+    "category": "Food",
+    "name": "carrot",
+    "icon": "assets/icons/app_icons/food_icons/food9.png"
+  },
+  {
+    "category": "Food",
+    "name": "cucumber",
+    "icon": "assets/icons/app_icons/food_icons/food10.png"
+  },
+  {
+    "category": "Food",
+    "name": "peas",
+    "icon": "assets/icons/app_icons/food_icons/food11.png"
+  },
+  {
+    "category": "Food",
+    "name": "apple",
+    "icon": "assets/icons/app_icons/food_icons/food12.png"
+  },
+  {
+    "category": "Food",
+    "name": "onion",
+    "icon": "assets/icons/app_icons/food_icons/food13.png"
+  },
+  {
+    "category": "Food",
+    "name": "garlic",
+    "icon": "assets/icons/app_icons/food_icons/food14.png"
+  },
+  {
+    "category": "Food",
+    "name": "cauliflower",
+    "icon": "assets/icons/app_icons/food_icons/food15.png"
+  },
+  {
+    "category": "Food",
+    "name": "cherry",
+    "icon": "assets/icons/app_icons/food_icons/food16.png"
+  },
+  {
+    "category": "Food",
+    "name": "leaves",
+    "icon": "assets/icons/app_icons/food_icons/food17.png"
+  },
+  {
+    "category": "Food",
+    "name": "fruit",
+    "icon": "assets/icons/app_icons/food_icons/food18.png"
+  },
+  {
+    "category": "Food",
+    "name": "lemon",
+    "icon": "assets/icons/app_icons/food_icons/food19.png"
+  },
+  {
+    "category": "Food",
+    "name": "orange",
+    "icon": "assets/icons/app_icons/food_icons/food20.png"
+  },
+  {
+    "category": "Food",
+    "name": "kiwi",
+    "icon": "assets/icons/app_icons/food_icons/food21.png"
+  },
+  {
+    "category": "Food",
+    "name": "melon",
+    "icon": "assets/icons/app_icons/food_icons/food22.png"
+  },
+  {
+    "category": "Food",
+    "name": "mango",
+    "icon": "assets/icons/app_icons/food_icons/food23.png"
+  },
+  {
+    "category": "Food",
+    "name": "peach",
+    "icon": "assets/icons/app_icons/food_icons/food24.png"
+  },
+  {
+    "category": "Food",
+    "name": "strawberry",
+    "icon": "assets/icons/app_icons/food_icons/food25.png"
+  },
+  {
+    "category": "Food",
+    "name": "grapes",
+    "icon": "assets/icons/app_icons/food_icons/food26.png"
+  },
+  {
+    "category": "Food",
+    "name": "salad_bowl",
+    "icon": "assets/icons/app_icons/food_icons/food27.png"
+  },
+  {
+    "category": "Food",
+    "name": "leafy_vegetable",
+    "icon": "assets/icons/app_icons/food_icons/food28.png"
+  },
+  {
+    "category": "Food",
+    "name": "cutlery",
+    "icon": "assets/icons/app_icons/food_icons/food29.png"
+  },
+  {
+    "category": "Food",
+    "name": "juice_glass",
+    "icon": "assets/icons/app_icons/food_icons/food30.png"
+  },
+  {
+    "category": "Food",
+    "name": "cocktail",
+    "icon": "assets/icons/app_icons/food_icons/food31.png"
+  },
+  {
+    "category": "Food",
+    "name": "coffee_cup",
+    "icon": "assets/icons/app_icons/food_icons/food32.png"
+  },
+  {
+    "category": "Food",
+    "name": "milkshake",
+    "icon": "assets/icons/app_icons/food_icons/food33.png"
+  },
+  {
+    "category": "Food",
+    "name": "wine_glass",
+    "icon": "assets/icons/app_icons/food_icons/food34.png"
+  },
+  {
+    "category": "Food",
+    "name": "popcorn",
+    "icon": "assets/icons/app_icons/food_icons/food35.png"
+  },
+  {
+    "category": "Food",
+    "name": "cold_drink",
+    "icon": "assets/icons/app_icons/food_icons/food36.png"
+  },
+  {
+    "category": "Food",
+    "name": "hotdog",
+    "icon": "assets/icons/app_icons/food_icons/food37.png"
+  },
+  {
+    "category": "Food",
+    "name": "food_box",
+    "icon": "assets/icons/app_icons/food_icons/food38.png"
+  },
+  {
+    "category": "Food",
+    "name": "rice_meal",
+    "icon": "assets/icons/app_icons/food_icons/food39.png"
+  },
+  {
+    "category": "Food",
+    "name": "donut",
+    "icon": "assets/icons/app_icons/food_icons/food40.png"
+  },
+  {
+    "category": "Food",
+    "name": "dessert",
+    "icon": "assets/icons/app_icons/food_icons/food41.png"
+  },
+  {
+    "category": "Food",
+    "name": "ice_lolly",
+    "icon": "assets/icons/app_icons/food_icons/food42.png"
+  },
+  {
+    "category": "Food",
+    "name": "taco",
+    "icon": "assets/icons/app_icons/food_icons/food43.png"
+  },
+  {
+    "category": "Food",
+    "name": "burrito",
+    "icon": "assets/icons/app_icons/food_icons/food44.png"
+  },
+  {
+    "category": "Food",
+    "name": "noodles",
+    "icon": "assets/icons/app_icons/food_icons/food45.png"
+  },
+  {
+    "category": "Food",
+    "name": "french_fries",
+    "icon": "assets/icons/app_icons/food_icons/food46.png"
+  },
+  {
+    "category": "Food",
+    "name": "pizza_slice",
+    "icon": "assets/icons/app_icons/food_icons/food47.png"
+  },
+  {
+    "category": "Food",
+    "name": "tea_cup",
+    "icon": "assets/icons/app_icons/food_icons/food48.png"
+  },
+  {
+    "category": "Food",
+    "name": "burger",
+    "icon": "assets/icons/app_icons/food_icons/food49.png"
+  },
+  {
+    "category": "Food",
+    "name": "bread_loaf",
+    "icon": "assets/icons/app_icons/food_icons/food50.png"
+  },
+  {
+    "category": "Food",
+    "name": "pizza_full",
+    "icon": "assets/icons/app_icons/food_icons/food51.png"
+  },
+  {
+    "category": "Food",
+    "name": "chicken_drumstick",
+    "icon": "assets/icons/app_icons/food_icons/food52.png"
+  },
+  {
+    "category": "Food",
+    "name": "fish",
+    "icon": "assets/icons/app_icons/food_icons/food53.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "polo_shirt",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping1.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "jacket",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping2.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "hat",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping3.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "skirt",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping4.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "handbag",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping5.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "dress",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping6.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "high_heels",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping7.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "sneakers",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping8.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "hat_fedora",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping9.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "watch",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping10.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "briefcase",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping11.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "perfume",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping12.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "ring",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping13.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "lipstick",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping14.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "sun_hat",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping15.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "headphones",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping16.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "mittens",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping17.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "winter_hat",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping18.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "socks",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping19.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "tie",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping20.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "tank_top",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping21.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "pants",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping22.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "receipt",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping23.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "hoodie",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping24.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "coat",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping25.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "tshirt",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping26.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "hanger",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping27.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "glasses",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping28.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "trash_bin",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping29.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "basket",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping30.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "cart",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping31.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "cart_alt",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping32.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "gift_box",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping33.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "tag",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping34.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "storefront",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping35.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "store",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping36.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "shop",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping37.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "shopping_bag",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping38.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "price_tag",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping39.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "label",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping40.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "label_alt",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping41.png"
+  },
+  {
+    "category": "Shopping",
+    "name": "label_outline",
+    "icon": "assets/icons/app_icons/shopping_icons/shopping42.png"
+  },
+  {
+    "category": "Devices",
+    "name": "cpu",
+    "icon": "assets/icons/app_icons/devices_icons/device1.png"
+  },
+  {
+    "category": "Devices",
+    "name": "chip",
+    "icon": "assets/icons/app_icons/devices_icons/device2.png"
+  },
+  {
+    "category": "Devices",
+    "name": "laptop",
+    "icon": "assets/icons/app_icons/devices_icons/device3.png"
+  },
+  {
+    "category": "Devices",
+    "name": "mouse",
+    "icon": "assets/icons/app_icons/devices_icons/device4.png"
+  },
+  {
+    "category": "Devices",
+    "name": "mouse_scroll",
+    "icon": "assets/icons/app_icons/devices_icons/device5.png"
+  },
+  {
+    "category": "Devices",
+    "name": "hard_drive",
+    "icon": "assets/icons/app_icons/devices_icons/device6.png"
+  },
+  {
+    "category": "Devices",
+    "name": "smartphone",
+    "icon": "assets/icons/app_icons/devices_icons/device7.png"
+  },
+  {
+    "category": "Devices",
+    "name": "tablet",
+    "icon": "assets/icons/app_icons/devices_icons/device8.png"
+  },
+  {
+    "category": "Devices",
+    "name": "scanner",
+    "icon": "assets/icons/app_icons/devices_icons/device9.png"
+  },
+  {
+    "category": "Devices",
+    "name": "router",
+    "icon": "assets/icons/app_icons/devices_icons/device10.png"
+  },
+  {
+    "category": "Devices",
+    "name": "monitor",
+    "icon": "assets/icons/app_icons/devices_icons/device11.png"
+  },
+  {
+    "category": "Devices",
+    "name": "desktop",
+    "icon": "assets/icons/app_icons/devices_icons/device12.png"
+  },
+  {
+    "category": "Devices",
+    "name": "mouse_alt",
+    "icon": "assets/icons/app_icons/devices_icons/device13.png"
+  },
+  {
+    "category": "Devices",
+    "name": "printer",
+    "icon": "assets/icons/app_icons/devices_icons/device14.png"
+  },
+  {
+    "category": "Devices",
+    "name": "display",
+    "icon": "assets/icons/app_icons/devices_icons/device15.png"
+  },
+  {
+    "category": "Devices",
+    "name": "tablet_alt",
+    "icon": "assets/icons/app_icons/devices_icons/device16.png"
+  },
+  {
+    "category": "Devices",
+    "name": "webcam",
+    "icon": "assets/icons/app_icons/devices_icons/device17.png"
+  },
+  {
+    "category": "Devices",
+    "name": "scanner_alt",
+    "icon": "assets/icons/app_icons/devices_icons/device18.png"
+  },
+  {
+    "category": "Devices",
+    "name": "camera",
+    "icon": "assets/icons/app_icons/devices_icons/device19.png"
+  },
+  {
+    "category": "Devices",
+    "name": "mobile_keypad",
+    "icon": "assets/icons/app_icons/devices_icons/device20.png"
+  },
+  {
+    "category": "Devices",
+    "name": "usb",
+    "icon": "assets/icons/app_icons/devices_icons/device21.png"
+  },
+  {
+    "category": "Devices",
+    "name": "smart_speaker",
+    "icon": "assets/icons/app_icons/devices_icons/device22.png"
+  },
+  {
+    "category": "Devices",
+    "name": "headphones",
+    "icon": "assets/icons/app_icons/devices_icons/device23.png"
+  },
+  {
+    "category": "Devices",
+    "name": "smartwatch",
+    "icon": "assets/icons/app_icons/devices_icons/device24.png"
+  },
+  {
+    "category": "Devices",
+    "name": "camera_alt",
+    "icon": "assets/icons/app_icons/devices_icons/device25.png"
+  },
+  {
+    "category": "Devices",
+    "name": "mouse_wireless",
+    "icon": "assets/icons/app_icons/devices_icons/device26.png"
+  },
+  {
+    "category": "Health",
+    "name": "first_aid_kit",
+    "icon": "assets/icons/app_icons/health_icons/health1.png"
+  },
+  {
+    "category": "Health",
+    "name": "ambulance",
+    "icon": "assets/icons/app_icons/health_icons/health2.png"
+  },
+  {
+    "category": "Health",
+    "name": "ear_hearing",
+    "icon": "assets/icons/app_icons/health_icons/health3.png"
+  },
+  {
+    "category": "Health",
+    "name": "bandage",
+    "icon": "assets/icons/app_icons/health_icons/health4.png"
+  },
+  {
+    "category": "Health",
+    "name": "ear",
+    "icon": "assets/icons/app_icons/health_icons/health5.png"
+  },
+  {
+    "category": "Health",
+    "name": "heart_cross",
+    "icon": "assets/icons/app_icons/health_icons/health6.png"
+  },
+  {
+    "category": "Health",
+    "name": "medical_cross",
+    "icon": "assets/icons/app_icons/health_icons/health7.png"
+  },
+  {
+    "category": "Health",
+    "name": "heartbeat",
+    "icon": "assets/icons/app_icons/health_icons/health8.png"
+  },
+  {
+    "category": "Health",
+    "name": "heart_monitor",
+    "icon": "assets/icons/app_icons/health_icons/health9.png"
+  },
+  {
+    "category": "Health",
+    "name": "iv_drip",
+    "icon": "assets/icons/app_icons/health_icons/health10.png"
+  },
+  {
+    "category": "Health",
+    "name": "ecg_paper",
+    "icon": "assets/icons/app_icons/health_icons/health11.png"
+  },
+  {
+    "category": "Health",
+    "name": "medical_bag",
+    "icon": "assets/icons/app_icons/health_icons/health12.png"
+  },
+  {
+    "category": "Health",
+    "name": "hospital_cross",
+    "icon": "assets/icons/app_icons/health_icons/health13.png"
+  },
+  {
+    "category": "Health",
+    "name": "pills",
+    "icon": "assets/icons/app_icons/health_icons/health14.png"
+  },
+  {
+    "category": "Health",
+    "name": "capsule",
+    "icon": "assets/icons/app_icons/health_icons/health15.png"
+  },
+  {
+    "category": "Health",
+    "name": "medicine_bottle",
+    "icon": "assets/icons/app_icons/health_icons/health16.png"
+  },
+  {
+    "category": "Health",
+    "name": "heartbeat_signal",
+    "icon": "assets/icons/app_icons/health_icons/health17.png"
+  },
+  {
+    "category": "Health",
+    "name": "hospital_bed",
+    "icon": "assets/icons/app_icons/health_icons/health18.png"
+  },
+  {
+    "category": "Health",
+    "name": "syringe",
+    "icon": "assets/icons/app_icons/health_icons/health19.png"
+  },
+  {
+    "category": "Health",
+    "name": "thermometer",
+    "icon": "assets/icons/app_icons/health_icons/health20.png"
+  },
+  {
+    "category": "Health",
+    "name": "wheelchair",
+    "icon": "assets/icons/app_icons/health_icons/health21.png"
+  },
+  {
+    "category": "Health",
+    "name": "heart_plus",
+    "icon": "assets/icons/app_icons/health_icons/health22.png"
+  },
+  {
+    "category": "Health",
+    "name": "medicine_jar",
+    "icon": "assets/icons/app_icons/health_icons/health23.png"
+  },
+  {
+    "category": "Health",
+    "name": "pill_capsule",
+    "icon": "assets/icons/app_icons/health_icons/health24.png"
+  },
+  {
+    "category": "Health",
+    "name": "tooth",
+    "icon": "assets/icons/app_icons/health_icons/health25.png"
+  },
+  {
+    "category": "Health",
+    "name": "heart_beat",
+    "icon": "assets/icons/app_icons/health_icons/health26.png"
+  },
+  {
+    "category": "Transports",
+    "name": "ship",
+    "icon": "assets/icons/app_icons/transports_icons/transports1.png"
+  },
+  {
+    "category": "Transports",
+    "name": "bus",
+    "icon": "assets/icons/app_icons/transports_icons/transports2.png"
+  },
+  {
+    "category": "Transports",
+    "name": "car",
+    "icon": "assets/icons/app_icons/transports_icons/transports3.png"
+  },
+  {
+    "category": "Transports",
+    "name": "taxi",
+    "icon": "assets/icons/app_icons/transports_icons/transports4.png"
+  },
+  {
+    "category": "Transports",
+    "name": "trolley",
+    "icon": "assets/icons/app_icons/transports_icons/transports5.png"
+  },
+  {
+    "category": "Transports",
+    "name": "minibus",
+    "icon": "assets/icons/app_icons/transports_icons/transports6.png"
+  },
+  {
+    "category": "Transports",
+    "name": "driver",
+    "icon": "assets/icons/app_icons/transports_icons/transports7.png"
+  },
+  {
+    "category": "Transports",
+    "name": "package",
+    "icon": "assets/icons/app_icons/transports_icons/transports8.png"
+  },
+  {
+    "category": "Transports",
+    "name": "train",
+    "icon": "assets/icons/app_icons/transports_icons/transports9.png"
+  },
+  {
+    "category": "Transports",
+    "name": "school_bus",
+    "icon": "assets/icons/app_icons/transports_icons/transports10.png"
+  },
+  {
+    "category": "Transports",
+    "name": "truck",
+    "icon": "assets/icons/app_icons/transports_icons/transports11.png"
+  },
+  {
+    "category": "Transports",
+    "name": "tram",
+    "icon": "assets/icons/app_icons/transports_icons/transports12.png"
+  },
+  {
+    "category": "Transports",
+    "name": "subway",
+    "icon": "assets/icons/app_icons/transports_icons/transports13.png"
+  },
+  {
+    "category": "Transports",
+    "name": "delivery_van",
+    "icon": "assets/icons/app_icons/transports_icons/transports14.png"
+  },
+  {
+    "category": "Transports",
+    "name": "small_car",
+    "icon": "assets/icons/app_icons/transports_icons/transports15.png"
+  },
+  {
+    "category": "Travel",
+    "name": "map_location",
+    "icon": "assets/icons/app_icons/travel_icons/travel1.png"
+  },
+  {
+    "category": "Travel",
+    "name": "train",
+    "icon": "assets/icons/app_icons/travel_icons/travel2.png"
+  },
+  {
+    "category": "Travel",
+    "name": "beach_sun",
+    "icon": "assets/icons/app_icons/travel_icons/travel3.png"
+  },
+  {
+    "category": "Travel",
+    "name": "helicopter",
+    "icon": "assets/icons/app_icons/travel_icons/travel4.png"
+  },
+  {
+    "category": "Travel",
+    "name": "hot_air_balloon",
+    "icon": "assets/icons/app_icons/travel_icons/travel5.png"
+  },
+  {
+    "category": "Travel",
+    "name": "alarm_clock",
+    "icon": "assets/icons/app_icons/travel_icons/travel6.png"
+  },
+  {
+    "category": "Travel",
+    "name": "compass",
+    "icon": "assets/icons/app_icons/travel_icons/travel7.png"
+  },
+  {
+    "category": "Travel",
+    "name": "airplane",
+    "icon": "assets/icons/app_icons/travel_icons/travel8.png"
+  },
+  {
+    "category": "Travel",
+    "name": "location_pin",
+    "icon": "assets/icons/app_icons/travel_icons/travel9.png"
+  },
+  {
+    "category": "Travel",
+    "name": "umbrella",
+    "icon": "assets/icons/app_icons/travel_icons/travel10.png"
+  },
+  {
+    "category": "Travel",
+    "name": "passport",
+    "icon": "assets/icons/app_icons/travel_icons/travel11.png"
+  },
+  {
+    "category": "Travel",
+    "name": "route",
+    "icon": "assets/icons/app_icons/travel_icons/travel12.png"
+  },
+  {
+    "category": "Travel",
+    "name": "briefcase",
+    "icon": "assets/icons/app_icons/travel_icons/travel13.png"
+  },
+  {
+    "category": "Travel",
+    "name": "luggage",
+    "icon": "assets/icons/app_icons/travel_icons/travel14.png"
+  },
+  {
+    "category": "Travel",
+    "name": "suitcase_tag",
+    "icon": "assets/icons/app_icons/travel_icons/travel15.png"
+  },
+  {
+    "category": "Logos",
+    "name": "chrome",
+    "icon": "assets/icons/app_icons/logos_icons/logo1.png"
+  },
+  {
+    "category": "Logos",
+    "name": "adobe",
+    "icon": "assets/icons/app_icons/logos_icons/logo2.png"
+  },
+  {
+    "category": "Logos",
+    "name": "amazon",
+    "icon": "assets/icons/app_icons/logos_icons/logo3.png"
+  },
+  {
+    "category": "Logos",
+    "name": "android",
+    "icon": "assets/icons/app_icons/logos_icons/logo4.png"
+  },
+  {
+    "category": "Logos",
+    "name": "apple",
+    "icon": "assets/icons/app_icons/logos_icons/logo5.png"
+  },
+  {
+    "category": "Logos",
+    "name": "behance",
+    "icon": "assets/icons/app_icons/logos_icons/logo6.png"
+  },
+  {
+    "category": "Logos",
+    "name": "bitcoin",
+    "icon": "assets/icons/app_icons/logos_icons/logo7.png"
+  },
+  {
+    "category": "Logos",
+    "name": "blackberry",
+    "icon": "assets/icons/app_icons/logos_icons/logo8.png"
+  },
+  {
+    "category": "Logos",
+    "name": "blogger",
+    "icon": "assets/icons/app_icons/logos_icons/logo9.png"
+  },
+  {
+    "category": "Logos",
+    "name": "dribbble",
+    "icon": "assets/icons/app_icons/logos_icons/logo10.png"
+  },
+  {
+    "category": "Logos",
+    "name": "dropbox",
+    "icon": "assets/icons/app_icons/logos_icons/logo11.png"
+  },
+  {
+    "category": "Logos",
+    "name": "messenger",
+    "icon": "assets/icons/app_icons/logos_icons/logo12.png"
+  },
+  {
+    "category": "Logos",
+    "name": "github",
+    "icon": "assets/icons/app_icons/logos_icons/logo13.png"
+  },
+  {
+    "category": "Logos",
+    "name": "google",
+    "icon": "assets/icons/app_icons/logos_icons/logo14.png"
+  },
+  {
+    "category": "Logos",
+    "name": "google_drive",
+    "icon": "assets/icons/app_icons/logos_icons/logo15.png"
+  },
+  {
+    "category": "Logos",
+    "name": "google_chat",
+    "icon": "assets/icons/app_icons/logos_icons/logo16.png"
+  },
+  {
+    "category": "Logos",
+    "name": "google_play",
+    "icon": "assets/icons/app_icons/logos_icons/logo17.png"
+  },
+  {
+    "category": "Logos",
+    "name": "html5",
+    "icon": "assets/icons/app_icons/logos_icons/logo18.png"
+  },
+  {
+    "category": "Logos",
+    "name": "css3",
+    "icon": "assets/icons/app_icons/logos_icons/logo19.png"
+  },
+  {
+    "category": "Logos",
+    "name": "js",
+    "icon": "assets/icons/app_icons/logos_icons/logo20.png"
+  },
+  {
+    "category": "Logos",
+    "name": "medium_alt",
+    "icon": "assets/icons/app_icons/logos_icons/logo21.png"
+  },
+  {
+    "category": "Logos",
+    "name": "nodejs",
+    "icon": "assets/icons/app_icons/logos_icons/logo22.png"
+  },
+  {
+    "category": "Logos",
+    "name": "javascript",
+    "icon": "assets/icons/app_icons/logos_icons/logo23.png"
+  },
+  {
+    "category": "Logos",
+    "name": "line",
+    "icon": "assets/icons/app_icons/logos_icons/logo24.png"
+  },
+  {
+    "category": "Logos",
+    "name": "linkedin",
+    "icon": "assets/icons/app_icons/logos_icons/logo25.png"
+  },
+  {
+    "category": "Logos",
+    "name": "loom",
+    "icon": "assets/icons/app_icons/logos_icons/logo26.png"
+  },
+  {
+    "category": "Logos",
+    "name": "medium",
+    "icon": "assets/icons/app_icons/logos_icons/logo27.png"
+  },
+  {
+    "category": "Logos",
+    "name": "opera",
+    "icon": "assets/icons/app_icons/logos_icons/logo28.png"
+  },
+  {
+    "category": "Logos",
+    "name": "pinterest",
+    "icon": "assets/icons/app_icons/logos_icons/logo29.png"
+  },
+  {
+    "category": "Logos",
+    "name": "reddit",
+    "icon": "assets/icons/app_icons/logos_icons/logo30.png"
+  },
+  {
+    "category": "Logos",
+    "name": "atom",
+    "icon": "assets/icons/app_icons/logos_icons/logo31.png"
+  },
+  {
+    "category": "Logos",
+    "name": "slack",
+    "icon": "assets/icons/app_icons/logos_icons/logo32.png"
+  },
+  {
+    "category": "Logos",
+    "name": "slack_alt",
+    "icon": "assets/icons/app_icons/logos_icons/logo33.png"
+  },
+  {
+    "category": "Logos",
+    "name": "snapchat_filled",
+    "icon": "assets/icons/app_icons/logos_icons/logo34.png"
+  },
+  {
+    "category": "Logos",
+    "name": "snapchat_outline",
+    "icon": "assets/icons/app_icons/logos_icons/logo35.png"
+  },
+  {
+    "category": "Logos",
+    "name": "facebook",
+    "icon": "assets/icons/app_icons/logos_icons/logo36.png"
+  },
+  {
+    "category": "Logos",
+    "name": "youtube_square",
+    "icon": "assets/icons/app_icons/logos_icons/logo37.png"
+  },
+  {
+    "category": "Logos",
+    "name": "youtube_play",
+    "icon": "assets/icons/app_icons/logos_icons/logo38.png"
+  },
+  {
+    "category": "Logos",
+    "name": "instagram_square",
+    "icon": "assets/icons/app_icons/logos_icons/logo39.png"
+  },
+  {
+    "category": "Logos",
+    "name": "google_photos",
+    "icon": "assets/icons/app_icons/logos_icons/logo40.png"
+  },
+  {
+    "category": "Logos",
+    "name": "youtube_alt",
+    "icon": "assets/icons/app_icons/logos_icons/logo41.png"
+  },
+  {
+    "category": "Logos",
+    "name": "skype",
+    "icon": "assets/icons/app_icons/logos_icons/logo42.png"
+  },
+  {
+    "category": "Logos",
+    "name": "telegram",
+    "icon": "assets/icons/app_icons/logos_icons/logo43.png"
+  },
+  {
+    "category": "Logos",
+    "name": "tumblr",
+    "icon": "assets/icons/app_icons/logos_icons/logo44.png"
+  },
+  {
+    "category": "Logos",
+    "name": "twitter",
+    "icon": "assets/icons/app_icons/logos_icons/logo45.png"
+  },
+  {
+    "category": "Logos",
+    "name": "microsoft",
+    "icon": "assets/icons/app_icons/logos_icons/logo46.png"
+  },
+  {
+    "category": "Logos",
+    "name": "vk",
+    "icon": "assets/icons/app_icons/logos_icons/logo47.png"
+  },
+  {
+    "category": "Logos",
+    "name": "vimeo",
+    "icon": "assets/icons/app_icons/logos_icons/logo48.png"
+  },
+  {
+    "category": "Logos",
+    "name": "vimeo_alt",
+    "icon": "assets/icons/app_icons/logos_icons/logo49.png"
+  },
+  {
+    "category": "Logos",
+    "name": "whatsapp",
+    "icon": "assets/icons/app_icons/logos_icons/logo50.png"
+  },
+  {
+    "category": "Logos",
+    "name": "youtube",
+    "icon": "assets/icons/app_icons/logos_icons/logo51.png"
+  },
+  {
+    "category": "Logos",
+    "name": "youtube_filled",
+    "icon": "assets/icons/app_icons/logos_icons/logo52.png"
+  },
+  {
+    "category": "Office",
+    "name": "add_file",
+    "icon": "assets/icons/app_icons/office_icons/office1.png"
+  },
+  {
+    "category": "Office",
+    "name": "add_document",
+    "icon": "assets/icons/app_icons/office_icons/office2.png"
+  },
+  {
+    "category": "Office",
+    "name": "add_folder",
+    "icon": "assets/icons/app_icons/office_icons/office3.png"
+  },
+  {
+    "category": "Office",
+    "name": "add_sheet",
+    "icon": "assets/icons/app_icons/office_icons/office4.png"
+  },
+  {
+    "category": "Office",
+    "name": "archive_box",
+    "icon": "assets/icons/app_icons/office_icons/office5.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_open",
+    "icon": "assets/icons/app_icons/office_icons/office6.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_locked",
+    "icon": "assets/icons/app_icons/office_icons/office7.png"
+  },
+  {
+    "category": "Office",
+    "name": "document_attachment",
+    "icon": "assets/icons/app_icons/office_icons/office8.png"
+  },
+  {
+    "category": "Office",
+    "name": "calculator",
+    "icon": "assets/icons/app_icons/office_icons/office9.png"
+  },
+  {
+    "category": "Office",
+    "name": "clipboard_text",
+    "icon": "assets/icons/app_icons/office_icons/office10.png"
+  },
+  {
+    "category": "Office",
+    "name": "clipboard_check",
+    "icon": "assets/icons/app_icons/office_icons/office11.png"
+  },
+  {
+    "category": "Office",
+    "name": "clipboard_list",
+    "icon": "assets/icons/app_icons/office_icons/office12.png"
+  },
+  {
+    "category": "Office",
+    "name": "clipboard_edit",
+    "icon": "assets/icons/app_icons/office_icons/office13.png"
+  },
+  {
+    "category": "Office",
+    "name": "clipboard_remove",
+    "icon": "assets/icons/app_icons/office_icons/office14.png"
+  },
+  {
+    "category": "Office",
+    "name": "close_document",
+    "icon": "assets/icons/app_icons/office_icons/office15.png"
+  },
+  {
+    "category": "Office",
+    "name": "document_blank",
+    "icon": "assets/icons/app_icons/office_icons/office16.png"
+  },
+  {
+    "category": "Office",
+    "name": "document_text",
+    "icon": "assets/icons/app_icons/office_icons/office17.png"
+  },
+  {
+    "category": "Office",
+    "name": "document_list",
+    "icon": "assets/icons/app_icons/office_icons/office18.png"
+  },
+  {
+    "category": "Office",
+    "name": "document_chart",
+    "icon": "assets/icons/app_icons/office_icons/office19.png"
+  },
+  {
+    "category": "Office",
+    "name": "document_outline",
+    "icon": "assets/icons/app_icons/office_icons/office20.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_blank",
+    "icon": "assets/icons/app_icons/office_icons/office21.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_text",
+    "icon": "assets/icons/app_icons/office_icons/office22.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_list",
+    "icon": "assets/icons/app_icons/office_icons/office23.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_download",
+    "icon": "assets/icons/app_icons/office_icons/office24.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_upload",
+    "icon": "assets/icons/app_icons/office_icons/office25.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_copy",
+    "icon": "assets/icons/app_icons/office_icons/office26.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_move",
+    "icon": "assets/icons/app_icons/office_icons/office27.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_add",
+    "icon": "assets/icons/app_icons/office_icons/office28.png"
+  },
+  {
+    "category": "Office",
+    "name": "page_remove",
+    "icon": "assets/icons/app_icons/office_icons/office29.png"
+  },
+  {
+    "category": "Office",
+    "name": "download_file",
+    "icon": "assets/icons/app_icons/office_icons/office30.png"
+  },
+  {
+    "category": "Office",
+    "name": "upload_file",
+    "icon": "assets/icons/app_icons/office_icons/office31.png"
+  },
+  {
+    "category": "Office",
+    "name": "favorite_file",
+    "icon": "assets/icons/app_icons/office_icons/office32.png"
+  },
+  {
+    "category": "Office",
+    "name": "favorite_folder",
+    "icon": "assets/icons/app_icons/office_icons/office33.png"
+  },
+  {
+    "category": "Office",
+    "name": "edit_document",
+    "icon": "assets/icons/app_icons/office_icons/office34.png"
+  },
+  {
+    "category": "Office",
+    "name": "desk_chair",
+    "icon": "assets/icons/app_icons/office_icons/office35.png"
+  },
+  {
+    "category": "Office",
+    "name": "document_locked",
+    "icon": "assets/icons/app_icons/office_icons/office36.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_document",
+    "icon": "assets/icons/app_icons/office_icons/office37.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_chart",
+    "icon": "assets/icons/app_icons/office_icons/office38.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_check",
+    "icon": "assets/icons/app_icons/office_icons/office39.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_upload",
+    "icon": "assets/icons/app_icons/office_icons/office40.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_download",
+    "icon": "assets/icons/app_icons/office_icons/office41.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_remove",
+    "icon": "assets/icons/app_icons/office_icons/office42.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_add",
+    "icon": "assets/icons/app_icons/office_icons/office43.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_sync",
+    "icon": "assets/icons/app_icons/office_icons/office44.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_delete",
+    "icon": "assets/icons/app_icons/office_icons/office45.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_open_alt",
+    "icon": "assets/icons/app_icons/office_icons/office46.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_settings",
+    "icon": "assets/icons/app_icons/office_icons/office47.png"
+  },
+  {
+    "category": "Office",
+    "name": "folder_security",
+    "icon": "assets/icons/app_icons/office_icons/office48.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_sync",
+    "icon": "assets/icons/app_icons/office_icons/office49.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_add",
+    "icon": "assets/icons/app_icons/office_icons/office50.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_remove",
+    "icon": "assets/icons/app_icons/office_icons/office51.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_search",
+    "icon": "assets/icons/app_icons/office_icons/office52.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_locked",
+    "icon": "assets/icons/app_icons/office_icons/office53.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_edit",
+    "icon": "assets/icons/app_icons/office_icons/office54.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_upload",
+    "icon": "assets/icons/app_icons/office_icons/office55.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_download",
+    "icon": "assets/icons/app_icons/office_icons/office56.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_chart",
+    "icon": "assets/icons/app_icons/office_icons/office57.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_copy",
+    "icon": "assets/icons/app_icons/office_icons/office58.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_move",
+    "icon": "assets/icons/app_icons/office_icons/office59.png"
+  },
+  {
+    "category": "Office",
+    "name": "file_open",
+    "icon": "assets/icons/app_icons/office_icons/office60.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "tasbeeh",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic1.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "allah_word",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic2.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "praying_person",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic3.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "mosque_gate",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic4.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "mosque_dome",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic5.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "masjid_arch",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic6.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "islamic_pattern",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic7.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "crescent_star",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic8.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "sacrificial_cow",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic9.png"
+  },
+  {
+    "category": "Islamic",
+    "name": "bismillah_symbol",
+    "icon": "assets/icons/app_icons/islamic_icons/islamic10.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "table_tennis",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies1.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "baseball",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies2.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "car_wheel",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies3.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "billiards_ball",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies4.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "volleyball",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies5.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "running",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies6.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "soccer_ball",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies7.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "rugby_ball",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies8.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "basketball_hoop",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies9.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "tennis_racket",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies10.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "baseball_bat",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies11.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "whistle",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies12.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "badminton",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies13.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "hockey_stick",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies14.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "chess_rook",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies15.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "kayak",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies16.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "roller_skate",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies17.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "boxing_glove",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies18.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "surfboard",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies19.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "archery_target",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies20.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "bowling_ball",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies21.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "bowling_pins",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies22.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "basketball",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies23.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "american_football",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies24.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "water_bottle",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies25.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "golf_club",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies26.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "camping_tent",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies27.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "art_palette",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies28.png"
+  },
+  {
+    "category": "Hobbies",
+    "name": "trophy",
+    "icon": "assets/icons/app_icons/hobbies_icons/hobbies29.png"
+  },
+  {
+    "category": "Education",
+    "name": "atom",
+    "icon": "assets/icons/app_icons/education_icons/education1.png"
+  },
+  {
+    "category": "Education",
+    "name": "medal",
+    "icon": "assets/icons/app_icons/education_icons/education2.png"
+  },
+  {
+    "category": "Education",
+    "name": "award",
+    "icon": "assets/icons/app_icons/education_icons/education3.png"
+  },
+  {
+    "category": "Education",
+    "name": "school_bell",
+    "icon": "assets/icons/app_icons/education_icons/education4.png"
+  },
+  {
+    "category": "Education",
+    "name": "notebook",
+    "icon": "assets/icons/app_icons/education_icons/education5.png"
+  },
+  {
+    "category": "Education",
+    "name": "book_closed",
+    "icon": "assets/icons/app_icons/education_icons/education6.png"
+  },
+  {
+    "category": "Education",
+    "name": "bookmark",
+    "icon": "assets/icons/app_icons/education_icons/education7.png"
+  },
+  {
+    "category": "Education",
+    "name": "scroll",
+    "icon": "assets/icons/app_icons/education_icons/education8.png"
+  },
+  {
+    "category": "Education",
+    "name": "brain",
+    "icon": "assets/icons/app_icons/education_icons/education9.png"
+  },
+  {
+    "category": "Education",
+    "name": "molecule",
+    "icon": "assets/icons/app_icons/education_icons/education10.png"
+  },
+  {
+    "category": "Education",
+    "name": "flask",
+    "icon": "assets/icons/app_icons/education_icons/education11.png"
+  },
+  {
+    "category": "Education",
+    "name": "lab_tube",
+    "icon": "assets/icons/app_icons/education_icons/education12.png"
+  },
+  {
+    "category": "Education",
+    "name": "dna",
+    "icon": "assets/icons/app_icons/education_icons/education13.png"
+  },
+  {
+    "category": "Education",
+    "name": "podium_trophy",
+    "icon": "assets/icons/app_icons/education_icons/education14.png"
+  },
+  {
+    "category": "Education",
+    "name": "textbook",
+    "icon": "assets/icons/app_icons/education_icons/education15.png"
+  },
+  {
+    "category": "Education",
+    "name": "abacus",
+    "icon": "assets/icons/app_icons/education_icons/education16.png"
+  },
+  {
+    "category": "Education",
+    "name": "medal_badge",
+    "icon": "assets/icons/app_icons/education_icons/education17.png"
+  },
+  {
+    "category": "Education",
+    "name": "graduation_cap",
+    "icon": "assets/icons/app_icons/education_icons/education18.png"
+  },
+  {
+    "category": "Education",
+    "name": "calendar",
+    "icon": "assets/icons/app_icons/education_icons/education19.png"
+  },
+  {
+    "category": "Education",
+    "name": "open_book",
+    "icon": "assets/icons/app_icons/education_icons/education20.png"
+  },
+  {
+    "category": "Education",
+    "name": "presentation",
+    "icon": "assets/icons/app_icons/education_icons/education21.png"
+  },
+  {
+    "category": "Education",
+    "name": "podium_speech",
+    "icon": "assets/icons/app_icons/education_icons/education22.png"
+  },
+  {
+    "category": "Education",
+    "name": "whiteboard",
+    "icon": "assets/icons/app_icons/education_icons/education23.png"
+  },
+  {
+    "category": "Education",
+    "name": "cross_mark_board",
+    "icon": "assets/icons/app_icons/education_icons/education24.png"
+  },
+  {
+    "category": "Education",
+    "name": "plus_board",
+    "icon": "assets/icons/app_icons/education_icons/education25.png"
+  },
+  {
+    "category": "Education",
+    "name": "blank_board",
+    "icon": "assets/icons/app_icons/education_icons/education26.png"
+  },
+  {
+    "category": "Education",
+    "name": "graph_board",
+    "icon": "assets/icons/app_icons/education_icons/education27.png"
+  },
+  {
+    "category": "Education",
+    "name": "edit_board",
+    "icon": "assets/icons/app_icons/education_icons/education28.png"
+  },
+  {
+    "category": "Education",
+    "name": "check_board",
+    "icon": "assets/icons/app_icons/education_icons/education29.png"
+  },
+  {
+    "category": "Education",
+    "name": "chart_board",
+    "icon": "assets/icons/app_icons/education_icons/education30.png"
+  },
+  {
+    "category": "Education",
+    "name": "robot",
+    "icon": "assets/icons/app_icons/education_icons/education31.png"
+  },
+  {
+    "category": "Education",
+    "name": "backpack",
+    "icon": "assets/icons/app_icons/education_icons/education32.png"
+  },
+  {
+    "category": "Education",
+    "name": "telescope",
+    "icon": "assets/icons/app_icons/education_icons/education33.png"
+  },
+  {
+    "category": "Education",
+    "name": "book_open",
+    "icon": "assets/icons/app_icons/education_icons/education34.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "surprised",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities1.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "sleepy",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities2.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "relaxed",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities3.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "sad",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities4.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "confused",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities5.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "neutral",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities6.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "happy",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities7.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "laughing",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities8.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "angry",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities9.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "ninja",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities10.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "calm",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities11.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "smile",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities12.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "nerdy",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities13.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "joyful",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities14.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "dizzy",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities15.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "blush",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities16.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "dead",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities17.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "shocked",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities18.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "worried",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities19.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "neutral_face",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities20.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "happy_simple",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities21.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "content",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities22.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "frustrated",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities23.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "nerd_glasses",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities24.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "confident",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities25.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "dead_eyes",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities26.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "angry_tense",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities27.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "furious",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities28.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "crying",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities29.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "embarrassed",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities30.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "playful",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities31.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "winking",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities32.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "neutral_smile",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities33.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "cheerful",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities34.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "friendly",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities35.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "person_outline",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities36.png"
+  },
+  {
+    "category": "Personalities",
+    "name": "group_love",
+    "icon": "assets/icons/app_icons/personalities_icons/personalities37.png"
+  },
+  {
+    "category": "Others",
+    "name": "party_popper",
+    "icon": "assets/icons/app_icons/other_icons/other1.png"
+  },
+  {
+    "category": "Others",
+    "name": "plant_pot",
+    "icon": "assets/icons/app_icons/other_icons/other2.png"
+  },
+  {
+    "category": "Others",
+    "name": "chat_bubble",
+    "icon": "assets/icons/app_icons/other_icons/other3.png"
+  },
+  {
+    "category": "Others",
+    "name": "add_circle",
+    "icon": "assets/icons/app_icons/other_icons/other4.png"
+  },
+  {
+    "category": "Others",
+    "name": "at_symbol",
+    "icon": "assets/icons/app_icons/other_icons/other5.png"
+  },
+  {
+    "category": "Others",
+    "name": "block_circle",
+    "icon": "assets/icons/app_icons/other_icons/other6.png"
+  },
+  {
+    "category": "Others",
+    "name": "smiley_face",
+    "icon": "assets/icons/app_icons/other_icons/other7.png"
+  },
+  {
+    "category": "Others",
+    "name": "no_entry",
+    "icon": "assets/icons/app_icons/other_icons/other8.png"
+  },
+  {
+    "category": "Others",
+    "name": "adult_18plus",
+    "icon": "assets/icons/app_icons/other_icons/other9.png"
+  },
+  {
+    "category": "Others",
+    "name": "football",
+    "icon": "assets/icons/app_icons/other_icons/other10.png"
+  },
+  {
+    "category": "Others",
+    "name": "anchor",
+    "icon": "assets/icons/app_icons/other_icons/other11.png"
+  },
+  {
+    "category": "Others",
+    "name": "female_symbol",
+    "icon": "assets/icons/app_icons/other_icons/other12.png"
+  },
+  {
+    "category": "Others",
+    "name": "check_mark",
+    "icon": "assets/icons/app_icons/other_icons/other14.png"
+  },
+  {
+    "category": "Others",
+    "name": "power_button",
+    "icon": "assets/icons/app_icons/other_icons/other15.png"
+  },
+  {
+    "category": "Others",
+    "name": "menu_bar",
+    "icon": "assets/icons/app_icons/other_icons/other16.png"
+  },
+  {
+    "category": "Others",
+    "name": "building_column",
+    "icon": "assets/icons/app_icons/other_icons/other17.png"
+  },
+  {
+    "category": "Others",
+    "name": "10plus",
+    "icon": "assets/icons/app_icons/other_icons/other18.png"
+  },
+  {
+    "category": "Others",
+    "name": "12plus",
+    "icon": "assets/icons/app_icons/other_icons/other19.png"
+  },
+  {
+    "category": "Others",
+    "name": "13plus",
+    "icon": "assets/icons/app_icons/other_icons/other20.png"
+  },
+  {
+    "category": "Others",
+    "name": "16plus",
+    "icon": "assets/icons/app_icons/other_icons/other21.png"
+  },
+  {
+    "category": "Others",
+    "name": "18plus",
+    "icon": "assets/icons/app_icons/other_icons/other22.png"
+  },
+  {
+    "category": "Others",
+    "name": "17plus",
+    "icon": "assets/icons/app_icons/other_icons/other23.png"
+  },
+  {
+    "category": "Others",
+    "name": "zero_plus",
+    "icon": "assets/icons/app_icons/other_icons/other24.png"
+  },
+  {
+    "category": "Others",
+    "name": "three_plus",
+    "icon": "assets/icons/app_icons/other_icons/other25.png"
+  },
+  {
+    "category": "Others",
+    "name": "six_plus",
+    "icon": "assets/icons/app_icons/other_icons/other26.png"
+  },
+  {
+    "category": "Others",
+    "name": "asterisk",
+    "icon": "assets/icons/app_icons/other_icons/other27.png"
+  },
+  {
+    "category": "Others",
+    "name": "link_chain",
+    "icon": "assets/icons/app_icons/other_icons/other28.png"
+  },
+  {
+    "category": "Others",
+    "name": "lightning_bolt",
+    "icon": "assets/icons/app_icons/other_icons/other30.png"
+  },
+  {
+    "category": "Others",
+    "name": "disabled_sign",
+    "icon": "assets/icons/app_icons/other_icons/other31.png"
+  },
+  {
+    "category": "Others",
+    "name": "cart_baby",
+    "icon": "assets/icons/app_icons/other_icons/other32.png"
+  },
+  {
+    "category": "Others",
+    "name": "cross_box",
+    "icon": "assets/icons/app_icons/other_icons/other33.png"
+  },
+  {
+    "category": "Others",
+    "name": "arrow_right",
+    "icon": "assets/icons/app_icons/other_icons/other34.png"
+  },
+  {
+    "category": "Others",
+    "name": "reload_arrow",
+    "icon": "assets/icons/app_icons/other_icons/other35.png"
+  },
+  {
+    "category": "Others",
+    "name": "justice_balance",
+    "icon": "assets/icons/app_icons/other_icons/other36.png"
+  },
+  {
+    "category": "Others",
+    "name": "bathtub",
+    "icon": "assets/icons/app_icons/other_icons/other37.png"
+  },
+  {
+    "category": "Others",
+    "name": "battery_low",
+    "icon": "assets/icons/app_icons/other_icons/other38.png"
+  },
+  {
+    "category": "Others",
+    "name": "link_connection",
+    "icon": "assets/icons/app_icons/other_icons/other39.png"
+  },
+  {
+    "category": "Others",
+    "name": "bed",
+    "icon": "assets/icons/app_icons/other_icons/other40.png"
+  },
+  {
+    "category": "Others",
+    "name": "bell_notification",
+    "icon": "assets/icons/app_icons/other_icons/other41.png"
+  },
+  {
+    "category": "Others",
+    "name": "no_signal",
+    "icon": "assets/icons/app_icons/other_icons/other42.png"
+  },
+  {
+    "category": "Others",
+    "name": "volume_off",
+    "icon": "assets/icons/app_icons/other_icons/other43.png"
+  },
+  {
+    "category": "Others",
+    "name": "double_arrow",
+    "icon": "assets/icons/app_icons/other_icons/other44.png"
+  },
+  {
+    "category": "Others",
+    "name": "layers",
+    "icon": "assets/icons/app_icons/other_icons/other45.png"
+  },
+  {
+    "category": "Others",
+    "name": "close_x",
+    "icon": "assets/icons/app_icons/other_icons/other46.png"
+  },
+  {
+    "category": "Others",
+    "name": "electricity_bolt",
+    "icon": "assets/icons/app_icons/other_icons/other47.png"
+  },
+  {
+    "category": "Others",
+    "name": "cube_3d",
+    "icon": "assets/icons/app_icons/other_icons/other48.png"
+  },
+  {
+    "category": "Others",
+    "name": "sparkle",
+    "icon": "assets/icons/app_icons/other_icons/other49.png"
+  },
+  {
+    "category": "Others",
+    "name": "office_building",
+    "icon": "assets/icons/app_icons/other_icons/other50.png"
+  },
+  {
+    "category": "Others",
+    "name": "perfume_bottle",
+    "icon": "assets/icons/app_icons/other_icons/other51.png"
+  },
+  {
+    "category": "Others",
+    "name": "calculator",
+    "icon": "assets/icons/app_icons/other_icons/other52.png"
+  },
+  {
+    "category": "Others",
+    "name": "close_box",
+    "icon": "assets/icons/app_icons/other_icons/other53.png"
+  },
+  {
+    "category": "Others",
+    "name": "plug",
+    "icon": "assets/icons/app_icons/other_icons/other54.png"
+  },
+  {
+    "category": "Others",
+    "name": "tick_box",
+    "icon": "assets/icons/app_icons/other_icons/other55.png"
+  },
+  {
+    "category": "Others",
+    "name": "calendar",
+    "icon": "assets/icons/app_icons/other_icons/other56.png"
+  },
+  {
+    "category": "Others",
+    "name": "cross",
+    "icon": "assets/icons/app_icons/other_icons/other57.png"
+  },
+  {
+    "category": "Others",
+    "name": "cancel",
+    "icon": "assets/icons/app_icons/other_icons/other58.png"
+  },
+  {
+    "category": "Others",
+    "name": "circle_cancel",
+    "icon": "assets/icons/app_icons/other_icons/other59.png"
+  },
+  {
+    "category": "Others",
+    "name": "coffee_cup",
+    "icon": "assets/icons/app_icons/other_icons/other60.png"
+  },
+  {
+    "category": "Others",
+    "name": "palette",
+    "icon": "assets/icons/app_icons/other_icons/other61.png"
+  },
+  {
+    "category": "Others",
+    "name": "pill",
+    "icon": "assets/icons/app_icons/other_icons/other62.png"
+  },
+  {
+    "category": "Others",
+    "name": "fork_knife",
+    "icon": "assets/icons/app_icons/other_icons/other63.png"
+  },
+  {
+    "category": "Others",
+    "name": "cube_small",
+    "icon": "assets/icons/app_icons/other_icons/other64.png"
+  },
+  {
+    "category": "Others",
+    "name": "timer",
+    "icon": "assets/icons/app_icons/other_icons/other65.png"
+  },
+  {
+    "category": "Others",
+    "name": "paper_plane",
+    "icon": "assets/icons/app_icons/other_icons/other66.png"
+  },
+  {
+    "category": "Others",
+    "name": "calendar_event",
+    "icon": "assets/icons/app_icons/other_icons/other67.png"
+  },
+  {
+    "category": "Others",
+    "name": "thumbs_down",
+    "icon": "assets/icons/app_icons/other_icons/other68.png"
+  },
+  {
+    "category": "Others",
+    "name": "bed_sleep",
+    "icon": "assets/icons/app_icons/other_icons/other69.png"
+  },
+  {
+    "category": "Others",
+    "name": "pencil_edit",
+    "icon": "assets/icons/app_icons/other_icons/other70.png"
+  },
+  {
+    "category": "Others",
+    "name": "rotate_arrow",
+    "icon": "assets/icons/app_icons/other_icons/other71.png"
+  },
+  {
+    "category": "Others",
+    "name": "octagon_warning",
+    "icon": "assets/icons/app_icons/other_icons/other72.png"
+  },
+  {
+    "category": "Others",
+    "name": "triangle_alert",
+    "icon": "assets/icons/app_icons/other_icons/other73.png"
+  },
+  {
+    "category": "Others",
+    "name": "circle_info",
+    "icon": "assets/icons/app_icons/other_icons/other74.png"
+  },
+  {
+    "category": "Others",
+    "name": "exclamation_mark",
+    "icon": "assets/icons/app_icons/other_icons/other75.png"
+  },
+  {
+    "category": "Others",
+    "name": "arrow_up_right",
+    "icon": "assets/icons/app_icons/other_icons/other76.png"
+  },
+  {
+    "category": "Others",
+    "name": "star_shape",
+    "icon": "assets/icons/app_icons/other_icons/other77.png"
+  },
+  {
+    "category": "Others",
+    "name": "thumbs_up_down",
+    "icon": "assets/icons/app_icons/other_icons/other78.png"
+  },
+  {
+    "category": "Others",
+    "name": "filter_funnel",
+    "icon": "assets/icons/app_icons/other_icons/other79.png"
+  },
+  {
+    "category": "Others",
+    "name": "flame_fire",
+    "icon": "assets/icons/app_icons/other_icons/other80.png"
+  },
+  {
+    "category": "Others",
+    "name": "airplane_departure",
+    "icon": "assets/icons/app_icons/other_icons/other81.png"
+  },
+  {
+    "category": "Others",
+    "name": "airplane_arrival",
+    "icon": "assets/icons/app_icons/other_icons/other82.png"
+  },
+  {
+    "category": "Others",
+    "name": "fork_spoon",
+    "icon": "assets/icons/app_icons/other_icons/other83.png"
+  },
+  {
+    "category": "Others",
+    "name": "fork_knife",
+    "icon": "assets/icons/app_icons/other_icons/other84.png"
+  },
+  {
+    "category": "Others",
+    "name": "sunny_day",
+    "icon": "assets/icons/app_icons/other_icons/other85.png"
+  },
+  {
+    "category": "Others",
+    "name": "glass_water",
+    "icon": "assets/icons/app_icons/other_icons/other86.png"
+  },
+  {
+    "category": "Others",
+    "name": "wine_glass",
+    "icon": "assets/icons/app_icons/other_icons/other87.png"
+  },
+  {
+    "category": "Others",
+    "name": "question_mark",
+    "icon": "assets/icons/app_icons/other_icons/other88.png"
+  },
+  {
+    "category": "Others",
+    "name": "clock_time",
+    "icon": "assets/icons/app_icons/other_icons/other89.png"
+  },
+  {
+    "category": "Others",
+    "name": "hourglass_timer",
+    "icon": "assets/icons/app_icons/other_icons/other90.png"
+  },
+  {
+    "category": "Others",
+    "name": "home_house",
+    "icon": "assets/icons/app_icons/other_icons/other91.png"
+  },
+  {
+    "category": "Others",
+    "name": "home_roof",
+    "icon": "assets/icons/app_icons/other_icons/other92.png"
+  },
+  {
+    "category": "Others",
+    "name": "link_chain",
+    "icon": "assets/icons/app_icons/other_icons/other93.png"
+  },
+  {
+    "category": "Others",
+    "name": "gear_settings",
+    "icon": "assets/icons/app_icons/other_icons/other94.png"
+  },
+  {
+    "category": "Others",
+    "name": "keyboard_top",
+    "icon": "assets/icons/app_icons/other_icons/other95.png"
+  },
+  {
+    "category": "Others",
+    "name": "keyboard_bottom",
+    "icon": "assets/icons/app_icons/other_icons/other96.png"
+  },
+  {
+    "category": "Others",
+    "name": "globe_world",
+    "icon": "assets/icons/app_icons/other_icons/other97.png"
+  },
+  {
+    "category": "Others",
+    "name": "key_unlock",
+    "icon": "assets/icons/app_icons/other_icons/other98.png"
+  },
+  {
+    "category": "Others",
+    "name": "key_lock",
+    "icon": "assets/icons/app_icons/other_icons/other99.png"
+  },
+  {
+    "category": "Others",
+    "name": "keyboard_arrow_up",
+    "icon": "assets/icons/app_icons/other_icons/other100.png"
+  },
+  {
+    "category": "Others",
+    "name": "keyboard_arrow_down",
+    "icon": "assets/icons/app_icons/other_icons/other101.png"
+  },
+  {
+    "category": "Others",
+    "name": "hand_wave",
+    "icon": "assets/icons/app_icons/other_icons/other102.png"
+  },
+  {
+    "category": "Others",
+    "name": "layers_stack",
+    "icon": "assets/icons/app_icons/other_icons/other103.png"
+  },
+  {
+    "category": "Others",
+    "name": "lifebuoy",
+    "icon": "assets/icons/app_icons/other_icons/other104.png"
+  },
+  {
+    "category": "Others",
+    "name": "thumbs_up",
+    "icon": "assets/icons/app_icons/other_icons/other105.png"
+  },
+  {
+    "category": "Others",
+    "name": "chain_link",
+    "icon": "assets/icons/app_icons/other_icons/other106.png"
+  },
+  {
+    "category": "Others",
+    "name": "broken_link",
+    "icon": "assets/icons/app_icons/other_icons/other107.png"
+  },
+  {
+    "category": "Others",
+    "name": "arrow_left_circle",
+    "icon": "assets/icons/app_icons/other_icons/other108.png"
+  },
+  {
+    "category": "Others",
+    "name": "arrow_left_square",
+    "icon": "assets/icons/app_icons/other_icons/other109.png"
+  },
+  {
+    "category": "Others",
+    "name": "arrow_right_square",
+    "icon": "assets/icons/app_icons/other_icons/other110.png"
+  },
+  {
+    "category": "Others",
+    "name": "arrow_right",
+    "icon": "assets/icons/app_icons/other_icons/other111.png"
+  },
+  {
+    "category": "Others",
+    "name": "gear_outline",
+    "icon": "assets/icons/app_icons/other_icons/other112.png"
+  },
+  {
+    "category": "Others",
+    "name": "magnifying_glass",
+    "icon": "assets/icons/app_icons/other_icons/other113.png"
+  },
+  {
+    "category": "Others",
+    "name": "sun_sharp",
+    "icon": "assets/icons/app_icons/other_icons/other114.png"
+  },
+  {
+    "category": "Others",
+    "name": "sun_circle",
+    "icon": "assets/icons/app_icons/other_icons/other115.png"
+  },
+  {
+    "category": "Others",
+    "name": "speaker_sound",
+    "icon": "assets/icons/app_icons/other_icons/other116.png"
+  },
+  {
+    "category": "Others",
+    "name": "megaphone",
+    "icon": "assets/icons/app_icons/other_icons/other117.png"
+  },
+  {
+    "category": "Others",
+    "name": "menu_vertical_dots",
+    "icon": "assets/icons/app_icons/other_icons/other118.png"
+  },
+  {
+    "category": "Others",
+    "name": "menu_horizontal_dots",
+    "icon": "assets/icons/app_icons/other_icons/other119.png"
+  },
+  {
+    "category": "Others",
+    "name": "microphone",
+    "icon": "assets/icons/app_icons/other_icons/other120.png"
+  },
+  {
+    "category": "Others",
+    "name": "minus_circle",
+    "icon": "assets/icons/app_icons/other_icons/other121.png"
+  },
+  {
+    "category": "Others",
+    "name": "minus_square",
+    "icon": "assets/icons/app_icons/other_icons/other122.png"
+  },
+  {
+    "category": "Others",
+    "name": "minus_rectangle",
+    "icon": "assets/icons/app_icons/other_icons/other123.png"
+  },
+  {
+    "category": "Others",
+    "name": "martini_glass",
+    "icon": "assets/icons/app_icons/other_icons/other124.png"
+  },
+  {
+    "category": "Others",
+    "name": "speaker_mute",
+    "icon": "assets/icons/app_icons/other_icons/other125.png"
+  },
+  {
+    "category": "Others",
+    "name": "signal_strength_low",
+    "icon": "assets/icons/app_icons/other_icons/other126.png"
+  },
+  {
+    "category": "Others",
+    "name": "signal_strength_high",
+    "icon": "assets/icons/app_icons/other_icons/other127.png"
+  },
+  {
+    "category": "Others",
+    "name": "calculator",
+    "icon": "assets/icons/app_icons/other_icons/other128.png"
+  },
+  {
+    "category": "Others",
+    "name": "no_audio",
+    "icon": "assets/icons/app_icons/other_icons/other129.png"
+  },
+  {
+    "category": "Others",
+    "name": "no_wifi",
+    "icon": "assets/icons/app_icons/other_icons/other130.png"
+  },
+  {
+    "category": "Others",
+    "name": "no_car",
+    "icon": "assets/icons/app_icons/other_icons/other131.png"
+  },
+  {
+    "category": "Others",
+    "name": "no_file",
+    "icon": "assets/icons/app_icons/other_icons/other132.png"
+  },
+  {
+    "category": "Others",
+    "name": "file_off",
+    "icon": "assets/icons/app_icons/other_icons/other133.png"
+  },
+  {
+    "category": "Others",
+    "name": "wifi_disabled",
+    "icon": "assets/icons/app_icons/other_icons/other134.png"
+  },
+  {
+    "category": "Others",
+    "name": "signal_disabled",
+    "icon": "assets/icons/app_icons/other_icons/other135.png"
+  },
+  {
+    "category": "Others",
+    "name": "folder_disabled",
+    "icon": "assets/icons/app_icons/other_icons/other136.png"
+  },
+  {
+    "category": "Others",
+    "name": "folder_off",
+    "icon": "assets/icons/app_icons/other_icons/other137.png"
+  },
+  {
+    "category": "Others",
+    "name": "bluetooth_off",
+    "icon": "assets/icons/app_icons/other_icons/other138.png"
+  },
+  {
+    "category": "Others",
+    "name": "camera_off",
+    "icon": "assets/icons/app_icons/other_icons/other139.png"
+  },
+  {
+    "category": "Others",
+    "name": "video_off",
+    "icon": "assets/icons/app_icons/other_icons/other140.png"
+  },
+  {
+    "category": "Others",
+    "name": "sound_off",
+    "icon": "assets/icons/app_icons/other_icons/other141.png"
+  },
+  {
+    "category": "Others",
+    "name": "image_off",
+    "icon": "assets/icons/app_icons/other_icons/other142.png"
+  },
+  {
+    "category": "Others",
+    "name": "gallery_off",
+    "icon": "assets/icons/app_icons/other_icons/other143.png"
+  },
+  {
+    "category": "Others",
+    "name": "connection_off",
+    "icon": "assets/icons/app_icons/other_icons/other144.png"
+  },
+  {
+    "category": "Others",
+    "name": "visibility_off",
+    "icon": "assets/icons/app_icons/other_icons/other145.png"
+  },
+  {
+    "category": "Others",
+    "name": "eye_closed",
+    "icon": "assets/icons/app_icons/other_icons/other146.png"
+  },
+  {
+    "category": "Others",
+    "name": "image_disabled",
+    "icon": "assets/icons/app_icons/other_icons/other147.png"
+  },
+  {
+    "category": "Others",
+    "name": "file_disabled",
+    "icon": "assets/icons/app_icons/other_icons/other148.png"
+  },
+  {
+    "category": "Others",
+    "name": "speaker_disabled",
+    "icon": "assets/icons/app_icons/other_icons/other149.png"
+  },
+  {
+    "category": "Others",
+    "name": "microphone_disabled",
+    "icon": "assets/icons/app_icons/other_icons/other150.png"
+  },
+  {
+    "category": "Others",
+    "name": "layers",
+    "icon": "assets/icons/app_icons/other_icons/other151.png"
+  },
+  {
+    "category": "Others",
+    "name": "send_paper_plane",
+    "icon": "assets/icons/app_icons/other_icons/other152.png"
+  },
+  {
+    "category": "Others",
+    "name": "bookmark",
+    "icon": "assets/icons/app_icons/other_icons/other153.png"
+  },
+  {
+    "category": "Others",
+    "name": "edit_square",
+    "icon": "assets/icons/app_icons/other_icons/other154.png"
+  },
+  {
+    "category": "Others",
+    "name": "edit_pencil",
+    "icon": "assets/icons/app_icons/other_icons/other155.png"
+  },
+  {
+    "category": "Others",
+    "name": "gas_pump",
+    "icon": "assets/icons/app_icons/other_icons/other156.png"
+  },
+  {
+    "category": "Others",
+    "name": "pizza_slice",
+    "icon": "assets/icons/app_icons/other_icons/other157.png"
+  },
+  {
+    "category": "Others",
+    "name": "airplane_takeoff",
+    "icon": "assets/icons/app_icons/other_icons/other158.png"
+  },
+  {
+    "category": "Others",
+    "name": "plus_sign",
+    "icon": "assets/icons/app_icons/other_icons/other159.png"
+  },
+  {
+    "category": "Others",
+    "name": "plus_square",
+    "icon": "assets/icons/app_icons/other_icons/other160.png"
+  },
+  {
+    "category": "Others",
+    "name": "power_button",
+    "icon": "assets/icons/app_icons/other_icons/other161.png"
+  },
+  {
+    "category": "Others",
+    "name": "refresh_arrows",
+    "icon": "assets/icons/app_icons/other_icons/other162.png"
+  },
+  {
+    "category": "Others",
+    "name": "wallet",
+    "icon": "assets/icons/app_icons/other_icons/other163.png"
+  },
+  {
+    "category": "Others",
+    "name": "umbrella",
+    "icon": "assets/icons/app_icons/other_icons/other164.png"
+  },
+  {
+    "category": "Others",
+    "name": "trash_bin",
+    "icon": "assets/icons/app_icons/other_icons/other165.png"
+  },
+  {
+    "category": "Others",
+    "name": "settings_outline",
+    "icon": "assets/icons/app_icons/other_icons/other166.png"
+  },
+  {
+    "category": "Others",
+    "name": "reload",
+    "icon": "assets/icons/app_icons/other_icons/other167.png"
+  },
+  {
+    "category": "Others",
+    "name": "rotate_right",
+    "icon": "assets/icons/app_icons/other_icons/other168.png"
+  },
+  {
+    "category": "Others",
+    "name": "minus_sign",
+    "icon": "assets/icons/app_icons/other_icons/other169.png"
+  },
+  {
+    "category": "Others",
+    "name": "wrench_tool",
+    "icon": "assets/icons/app_icons/other_icons/other170.png"
+  },
+  {
+    "category": "Others",
+    "name": "magnifying_glass",
+    "icon": "assets/icons/app_icons/other_icons/other171.png"
+  },
+  {
+    "category": "Others",
+    "name": "wifi_signal",
+    "icon": "assets/icons/app_icons/other_icons/other172.png"
+  },
+  {
+    "category": "Others",
+    "name": "bookmark_outline",
+    "icon": "assets/icons/app_icons/other_icons/other173.png"
+  },
+  {
+    "category": "Others",
+    "name": "bookmark_filled",
+    "icon": "assets/icons/app_icons/other_icons/other174.png"
+  },
+  {
+    "category": "Others",
+    "name": "gear_solid",
+    "icon": "assets/icons/app_icons/other_icons/other175.png"
+  },
+  {
+    "category": "Others",
+    "name": "share_nodes",
+    "icon": "assets/icons/app_icons/other_icons/other176.png"
+  },
+  {
+    "category": "Others",
+    "name": "speaker_volume",
+    "icon": "assets/icons/app_icons/other_icons/other177.png"
+  },
+  {
+    "category": "Others",
+    "name": "enter_arrow",
+    "icon": "assets/icons/app_icons/other_icons/other178.png"
+  },
+  {
+    "category": "Others",
+    "name": "fork_and_knife",
+    "icon": "assets/icons/app_icons/other_icons/other179.png"
+  },
+  {
+    "category": "Others",
+    "name": "star_outline",
+    "icon": "assets/icons/app_icons/other_icons/other180.png"
+  },
+  {
+    "category": "Others",
+    "name": "dot_circle",
+    "icon": "assets/icons/app_icons/other_icons/other181.png"
+  },
+  {
+    "category": "Others",
+    "name": "sun_bright",
+    "icon": "assets/icons/app_icons/other_icons/other182.png"
+  },
+  {
+    "category": "Others",
+    "name": "waves_water",
+    "icon": "assets/icons/app_icons/other_icons/other183.png"
+  },
+  {
+    "category": "Others",
+    "name": "refresh_sync",
+    "icon": "assets/icons/app_icons/other_icons/other184.png"
+  },
+  {
+    "category": "Others",
+    "name": "lamp",
+    "icon": "assets/icons/app_icons/other_icons/other185.png"
+  },
+  {
+    "category": "Others",
+    "name": "car_front",
+    "icon": "assets/icons/app_icons/other_icons/other186.png"
+  },
+  {
+    "category": "Others",
+    "name": "trash_can_alt",
+    "icon": "assets/icons/app_icons/other_icons/other187.png"
+  },
+  {
+    "category": "Others",
+    "name": "lightning_bolt",
+    "icon": "assets/icons/app_icons/other_icons/other188.png"
+  },
+  {
+    "category": "Others",
+    "name": "toggle_on",
+    "icon": "assets/icons/app_icons/other_icons/other189.png"
+  },
+  {
+    "category": "Others",
+    "name": "toggle_off",
+    "icon": "assets/icons/app_icons/other_icons/other190.png"
+  },
+  {
+    "category": "Others",
+    "name": "traffic_light",
+    "icon": "assets/icons/app_icons/other_icons/other191.png"
+  },
+  {
+    "category": "Others",
+    "name": "delete_bin",
+    "icon": "assets/icons/app_icons/other_icons/other192.png"
+  },
+  {
+    "category": "Others",
+    "name": "trees",
+    "icon": "assets/icons/app_icons/other_icons/other193.png"
+  },
+  {
+    "category": "Others",
+    "name": "television",
+    "icon": "assets/icons/app_icons/other_icons/other194.png"
+  },
+  {
+    "category": "Others",
+    "name": "upload_arrow",
+    "icon": "assets/icons/app_icons/other_icons/other195.png"
+  },
+  {
+    "category": "Others",
+    "name": "diamond_shape",
+    "icon": "assets/icons/app_icons/other_icons/other196.png"
+  },
+  {
+    "category": "Others",
+    "name": "folder_cross",
+    "icon": "assets/icons/app_icons/other_icons/other197.png"
+  },
+  {
+    "category": "Others",
+    "name": "cassette_tape",
+    "icon": "assets/icons/app_icons/other_icons/other198.png"
+  },
+  {
+    "category": "Others",
+    "name": "keyhole",
+    "icon": "assets/icons/app_icons/other_icons/other199.png"
+  },
+  {
+    "category": "Others",
+    "name": "sound_low",
+    "icon": "assets/icons/app_icons/other_icons/other200.png"
+  },
+  {
+    "category": "Others",
+    "name": "sound_high",
+    "icon": "assets/icons/app_icons/other_icons/other201.png"
+  },
+  {
+    "category": "Others",
+    "name": "water_drop",
+    "icon": "assets/icons/app_icons/other_icons/other202.png"
+  },
+  {
+    "category": "Others",
+    "name": "glass_water",
+    "icon": "assets/icons/app_icons/other_icons/other203.png"
+  },
+  {
+    "category": "Others",
+    "name": "yin_yang",
+    "icon": "assets/icons/app_icons/other_icons/other204.png"
+  },
+  {
+    "category": "Others",
+    "name": "wifi_off",
+    "icon": "assets/icons/app_icons/other_icons/other205.png"
+  },
+  {
+    "category": "Others",
+    "name": "plus_circle",
+    "icon": "assets/icons/app_icons/other_icons/other206.png"
+  },
+  {
+    "category": "Others",
+    "name": "minus_circle",
+    "icon": "assets/icons/app_icons/other_icons/other207.png"
+  },
+  {
+    "category": "Others",
+    "name": "remove_circle",
+    "icon": "assets/icons/app_icons/other_icons/other208.png"
+  }
+]

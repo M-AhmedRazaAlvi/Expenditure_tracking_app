@@ -1,0 +1,29 @@
+class RouteConstant {
+  static const String initialRoute = '/';
+  static const String appOnBoardingUI = 'app_on_boarding_screen';
+  static const String authWelcomeScreenUI = 'auth_welcome_screen';
+  static const String loginScreenUI = 'login_screen';
+  static const String homePageUI = 'home_page_screen';
+  static const String appBottomNavBarUI = 'app_bottom_nav_bar_screen';
+  static const String savingAccountScreenUI = 'saving_account_screen';
+  static const String setUpScreen = 'set_up_screen';
+  static const String setupWizardScreen = 'set_up_wizard_screen';
+  static const String setupCompleteScreen = 'set_up_complete_screen';
+  static const String addBudgetHomeScreen = 'add_budget_home_screen';
+  static const String balanceScreen = 'balance_screen';
+  static const String customSummaryDetails = 'custom_summary_details';
+  static const String savingsScreen = 'savings_screen';
+  static const String savingGoalsScreen = 'saving_goals_screen';
+  static const String debtsScreen = 'debts_screen';
+  static const String debtsPayOffScreen = 'debts_pay_off_screen';
+  static const String settingScreen = 'setting_screen';
+  static const String incomeCategories = 'income_categories';
+  static const String monthlyIncome = 'monthly_income';
+  static const String addMonthlyCommitment = 'add_monthly_commitment';
+  static const String tipsScreen = 'tips_screen';
+  static const String numberFormattingScreen = 'number_formatting_screen';
+  static const String accountDeletedSuccessfully = 'account_deleted_successfully';
+  static const String expenseCategoryScreen = 'expense_category_screen';
+  static const String totalBudgetScreen = 'total_budget_screen';
+  static const String dailyReminderScreen = 'daily_reminder_screen';
+}

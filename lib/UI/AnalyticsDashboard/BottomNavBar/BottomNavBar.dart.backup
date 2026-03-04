@@ -1,0 +1,194 @@
+import 'package:expenditure_tracking_app/Components/Text/TextStyle.dart';
+import 'package:expenditure_tracking_app/Provider/AppBottomNavProvider/AppBottomNavProvider.dart';
+import 'package:expenditure_tracking_app/Utils/Constant/AssetImages.dart';
+import 'package:expenditure_tracking_app/Utils/Constant/ColorConstants.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+import 'package:provider/provider.dart';
+
+import '../../../Provider/AddExpenseProvider/AddExpenseProvider.dart';
+import '../../../Provider/SettingUpProvider/IncomeProvider/IncomeProvider.dart';
+import '../../../Provider/SettingUpProvider/SettingUpProvider.dart';
+import '../../../Utils/Constant/AppColors/AppColors.dart';
+import '../../../Utils/HelperFunction/PdfExportHelper.dart';
+import '../AnalyticScreens/AnalyticsDashboardScreen.dart';
+import '../AnalyticScreens/CustomAnalytics/CustomAnalyticsScreen.dart';
+import '../AnalyticScreens/FinancialFacts/FinancialFactsScreen.dart';
+import '../AnalyticScreens/LastMonthAnalytics/LastMonthAnalyticsScreen.dart';
+import '../AnalyticScreens/LastYearAnalyticsScreen/LastYearAnalyticsScreen.dart';
+
+class AppBottomNavBar extends StatefulWidget {
+  @override
+  _AppBottomNavBarState createState() => _AppBottomNavBarState();
+}
+
+class _AppBottomNavBarState extends State<AppBottomNavBar> {
+  final List<Widget> screens = [
+    AnalyticsDashboardScreen(),
+    LastMonthAnalyticsScreen(),
+    LastYearAnalyticsScreen(),
+    CustomAnalyticsScreen(),
+    FinancialFactsScreen(),
+  ];
+
+  final PageStorageBucket bucket = PageStorageBucket();
+
+  @override
+  void initState() {
+    super.initState();
+    // Always reset to index 0 when this widget is created
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final provider = Provider.of<AppBottomNavProvider>(context, listen: false);
+      provider.setCurrentBottomTabIndex(0);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Consumer<AppBottomNavProvider>(builder: (context, appBottomNavProvider, _) {
+      var tapIndex = appBottomNavProvider.currentBottomTabIndex;
+      final appColor = Theme.of(context).extension<AppColors>();
+      return Scaffold(
+        backgroundColor: appColor?.colorAFB,
+        extendBodyBehindAppBar: true,
+        appBar: AppBar(
+          backgroundColor: appColor?.colorAFB,
+          leading: IconButton(
+            icon: Icon(Icons.arrow_back_ios_new, size: 14.sp, color: appColor?.grey937),
+            onPressed: () => Navigator.of(context).pop(),
+          ),
+          centerTitle: true,
+          title: Text(
+            tapIndex == 3
+                ? "Custom Analytics"
+                : tapIndex == 4
+                    ? "Financial Facts"
+                    : "Analytics",
+            style: AppTextStyle().regularText().copyWith(
+                  fontWeight: FontWeight.w600,
+                  color: appColor?.grey937,
+                ),
+          ),
+          actions: [
+            Container(
+              margin: EdgeInsetsDirectional.only(end: 12.w),
+              decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: appColor!.grey7EB)),
+              child: IconButton(
+                icon: Icon(Icons.file_download_outlined, color: appColor.grey563),
+                onPressed: () async {
+                  // PDF export logic based on selected tab
+                  String title = "Analytics Report";
+                  List<Map<String, String>> data = [];
+                  if (tapIndex == 0) {
+                    title = "This Month Analytics";
+                    final addExpenseProvider = Provider.of<AddExpenseProvider>(context, listen: false);
+                    final settingUpProvider = Provider.of<SettingUpProvider>(context, listen: false);
+                    final incomeProvider = Provider.of<IncomeProvider>(context, listen: false);
+                    double income = incomeProvider.totalIncome;
+                    double expenses = addExpenseProvider.totalMonthlyExpense;
+                    double savings = settingUpProvider.totalSavings;
+                    double budget = double.tryParse(settingUpProvider.amountController.text) ?? 0.0;
+                    double remaining = (budget - expenses - savings).clamp(0, budget);
+                    data = [
+                      {"label": "Income", "value": income.toStringAsFixed(0)},
+                      {"label": "Expenses", "value": expenses.toStringAsFixed(0)},
+                      {"label": "Savings", "value": savings.toStringAsFixed(0)},
+                      {"label": "Remaining", "value": remaining.toStringAsFixed(0)},
+                      {"label": "Budget", "value": budget.toStringAsFixed(0)},
+                    ];
+                  } else if (tapIndex == 1) {
+                    title = "Last Month Analytics";
+                    data = [
+                      {"label": "Summary", "value": "See last month analytics"},
+                    ];
+                  } else if (tapIndex == 2) {
+                    title = "Last Year Analytics";
+                    data = [
+                      {"label": "Summary", "value": "See last year analytics"},
+                    ];
+                  } else if (tapIndex == 3) {
+                    title = "Custom Analytics";
+                    data = [
+                      {"label": "Summary", "value": "See custom analytics for selected range"},
+                    ];
+                  } else if (tapIndex == 4) {
+                    title = "Financial Facts";
+                    data = [
+                      {"label": "Summary", "value": "See financial facts analytics"},
+                    ];
+                  }
+                  final pdfBytes = await PdfExportHelper.generateAnalyticsPdf(title: title, data: data);
+                  final filePath = await PdfExportHelper.savePdf(pdfBytes, '${title.replaceAll(' ', '_')}.pdf');
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(content: Text('PDF saved to: $filePath')),
+                  );
+                },
+              ),
+            ),
+          ],
+        ),
+        body: PageStorage(
+          child: screens[appBottomNavProvider.currentBottomTabIndex],
+          bucket: bucket,
+        ),
+        bottomNavigationBar: SafeArea(
+          // ✅ Prevents UI overlap
+          child: BottomAppBar(
+            elevation: 10,
+            color: appColor.colorAFB,
+            child: Padding(
+              padding: EdgeInsets.symmetric(vertical: 5.h), // ✅ Reduce padding
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceAround, // ✅ Ensure spacing
+                children: [
+                  _bottomNavItem(appColor, context, 0, AssetsImages.monthIcon, "This Month", appBottomNavProvider),
+                  _bottomNavItem(appColor, context, 1, AssetsImages.lastMonthIcon, "Last Months", appBottomNavProvider),
+                  _bottomNavItem(appColor, context, 2, AssetsImages.lastYear, "Last Years", appBottomNavProvider),
+                  _bottomNavItem(appColor, context, 3, AssetsImages.custom, "Custom", appBottomNavProvider),
+                  _bottomNavItem(appColor, context, 4, AssetsImages.facts, "Financial", appBottomNavProvider),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+    });
+  }
+
+  Widget _bottomNavItem(AppColors appColor, BuildContext context, int index, String icon, String label,
+      AppBottomNavProvider appBottomNavProvider) {
+    bool isSelected = appBottomNavProvider.currentBottomTabIndex == index;
+
+    return Expanded(
+      child: InkWell(
+        onTap: () {
+          appBottomNavProvider.setCurrentBottomTabIndex(index);
+        },
+        child: SizedBox(
+          height: 50.h,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              SvgPicture.asset(
+                icon,
+                color: isSelected ? ColorConstants.blue8E0 : appColor.grey151,
+                height: 18.sp, // ✅ Reduce size slightly
+                width: 18.sp,
+              ),
+              SizedBox(height: 2.h),
+              Text(
+                label,
+                textAlign: TextAlign.center, // ✅ Ensures text is aligned
+                style: AppTextStyle().regularText().copyWith(
+                      color: isSelected ? ColorConstants.blue8E0 : appColor.grey151,
+                      fontSize: 9.sp, // ✅ Reduce text size slightly
+                    ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
